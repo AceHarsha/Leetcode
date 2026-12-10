@@ -6,8 +6,30 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/AceHarsha/Leetcode/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/AceHarsha/Leetcode/tree/master/0066-plus-one) |
+| [0204-count-primes](https://github.com/AceHarsha/Leetcode/tree/master/0204-count-primes) |
 ## Array
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/AceHarsha/Leetcode/tree/master/0066-plus-one) |
+| [0204-count-primes](https://github.com/AceHarsha/Leetcode/tree/master/0204-count-primes) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/AceHarsha/Leetcode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/AceHarsha/Leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/AceHarsha/Leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/AceHarsha/Leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/AceHarsha/Leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
