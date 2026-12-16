@@ -7,6 +7,7 @@
 | [0009-palindrome-number](https://github.com/AceHarsha/Leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/AceHarsha/Leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/AceHarsha/Leetcode/tree/master/0066-plus-one) |
+| [0172-factorial-trailing-zeroes](https://github.com/AceHarsha/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/AceHarsha/Leetcode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/AceHarsha/Leetcode/tree/master/0263-ugly-number) |
 | [0507-perfect-number](https://github.com/AceHarsha/Leetcode/tree/master/0507-perfect-number) |
