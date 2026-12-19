@@ -13,6 +13,7 @@
 | [0204-count-primes](https://github.com/AceHarsha/Leetcode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/AceHarsha/Leetcode/tree/master/0263-ugly-number) |
 | [0507-perfect-number](https://github.com/AceHarsha/Leetcode/tree/master/0507-perfect-number) |
+| [1154-day-of-the-year](https://github.com/AceHarsha/Leetcode/tree/master/1154-day-of-the-year) |
 ## Array
 |  |
 | ------- |
@@ -50,6 +51,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/AceHarsha/Leetcode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/AceHarsha/Leetcode/tree/master/0014-longest-common-prefix) |
+| [1154-day-of-the-year](https://github.com/AceHarsha/Leetcode/tree/master/1154-day-of-the-year) |
 ## Linked List
 |  |
 | ------- |
