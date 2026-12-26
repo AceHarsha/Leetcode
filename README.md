@@ -25,6 +25,7 @@
 | [0027-remove-element](https://github.com/AceHarsha/Leetcode/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/AceHarsha/Leetcode/tree/master/0066-plus-one) |
 | [0204-count-primes](https://github.com/AceHarsha/Leetcode/tree/master/0204-count-primes) |
+| [2956-find-common-elements-between-two-arrays](https://github.com/AceHarsha/Leetcode/tree/master/2956-find-common-elements-between-two-arrays) |
 ## Enumeration
 |  |
 | ------- |
@@ -51,6 +52,7 @@
 | [0001-two-sum](https://github.com/AceHarsha/Leetcode/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/AceHarsha/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/AceHarsha/Leetcode/tree/master/0013-roman-to-integer) |
+| [2956-find-common-elements-between-two-arrays](https://github.com/AceHarsha/Leetcode/tree/master/2956-find-common-elements-between-two-arrays) |
 ## String
 |  |
 | ------- |
