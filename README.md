@@ -23,6 +23,7 @@
 | [0014-longest-common-prefix](https://github.com/AceHarsha/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AceHarsha/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/AceHarsha/Leetcode/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/AceHarsha/Leetcode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/AceHarsha/Leetcode/tree/master/0066-plus-one) |
 | [0204-count-primes](https://github.com/AceHarsha/Leetcode/tree/master/0204-count-primes) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/AceHarsha/Leetcode/tree/master/2956-find-common-elements-between-two-arrays) |
@@ -81,6 +82,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/AceHarsha/Leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/AceHarsha/Leetcode/tree/master/0069-sqrtx) |
 ## Newton's Method
 |  |
