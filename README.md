@@ -16,6 +16,7 @@
 | [0263-ugly-number](https://github.com/AceHarsha/Leetcode/tree/master/0263-ugly-number) |
 | [0507-perfect-number](https://github.com/AceHarsha/Leetcode/tree/master/0507-perfect-number) |
 | [1154-day-of-the-year](https://github.com/AceHarsha/Leetcode/tree/master/1154-day-of-the-year) |
+| [2235-add-two-integers](https://github.com/AceHarsha/Leetcode/tree/master/2235-add-two-integers) |
 ## Array
 |  |
 | ------- |
