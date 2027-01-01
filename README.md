@@ -11,6 +11,7 @@
 | [0013-roman-to-integer](https://github.com/AceHarsha/Leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/AceHarsha/Leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/AceHarsha/Leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/AceHarsha/Leetcode/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/AceHarsha/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/AceHarsha/Leetcode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/AceHarsha/Leetcode/tree/master/0263-ugly-number) |
@@ -118,4 +119,12 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AceHarsha/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/AceHarsha/Leetcode/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/AceHarsha/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
